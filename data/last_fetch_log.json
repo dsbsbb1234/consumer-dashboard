@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-25T11:58:42+08:00",
+  "latest_data_date": "2026-12-25",
+  "ok_sources": 24,
+  "total_sources": 24,
+  "items": [
+    {
+      "source": "exports",
+      "status": "ok",
+      "detail": "获取成功（6条）"
+    },
+    {
+      "source": "cpi",
+      "status": "ok",
+      "detail": "获取成功（18条）"
+    },
+    {
+      "source": "fed_rate",
+      "status": "ok",
+      "detail": "获取成功（2条）"
+    },
+    {
+      "source": "ppi",
+      "status": "ok",
+      "detail": "获取成功（18条）"
+    },
+    {
+      "source": "fx_usdcny",
+      "status": "ok",
+      "detail": "获取成功（45条）"
+    },
+    {
+      "source": "gold_gc",
+      "status": "ok",
+      "detail": "获取成功（45条）"
+    },
+    {
+      "source": "chinabond",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "brent_oil",
+      "status": "ok",
+      "detail": "获取成功（45条）"
+    },
+    {
+      "source": "fut_pr",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "fut_sc",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "fut_lh",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "retail",
+      "status": "ok",
+      "detail": "获取成功（6条）"
+    },
+    {
+      "source": "fut_b",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "cs_000932_perf",
+      "status": "ok",
+      "detail": "获取成功（15条）"
+    },
+    {
+      "source": "wti_cl",
+      "status": "ok",
+      "detail": "获取成功（45条）"
+    },
+    {
+      "source": "fut_cu",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "fut_sr",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "sw1",
+      "status": "ok",
+      "detail": "获取成功（31条）"
+    },
+    {
+      "source": "fut_al",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "fut_a",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "cs_000932_ind",
+      "status": "ok",
+      "detail": "获取成功（20条）"
+    },
+    {
+      "source": "sse_etf",
+      "status": "ok",
+      "detail": "获取成功（2条）"
+    },
+    {
+      "source": "cs_930955",
+      "status": "ok",
+      "detail": "获取成功（20条）"
+    },
+    {
+      "source": "manual_data.xlsx",
+      "status": "ok",
+      "detail": "已合并工作表：白酒渠道批价、餐饮茶饮月度趋势、酒店周度跟踪、量贩零食门店数、生鲜乳与生猪周报"
+    }
+  ]
+}

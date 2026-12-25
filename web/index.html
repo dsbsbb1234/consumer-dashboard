@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>消费与宏观数据看板</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="top-strip"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="title-block">
+        <div class="eyebrow">消费高频观察 · 宏观与行业跟踪</div>
+        <h1>消费与宏观数据看板</h1>
+        <p class="subtitle">从高频数据感知消费：宏观利率、市场筹码、行业专题与成本价格一屏跟踪。每个数字都带来源、数据日期与规则信号，缺失不估算。</p>
+      </div>
+      <div class="top-meta">
+        <div class="meta-line"><span>最近更新</span><strong id="last-updated">正在读取…</strong></div>
+        <div class="meta-line"><span>数据最晚日期</span><strong id="data-asof">—</strong></div>
+        <div class="meta-line" id="coverage-line">模块覆盖：—</div>
+        <div class="top-actions">
+          <button class="btn btn-primary" id="fetch-live-btn" type="button" title="实时拉取免费公开数据并重新读取 manual_data.xlsx">采集最新数据</button>
+          <button class="btn" id="reload-btn" type="button">重新读取</button>
+          <button class="btn btn-ghost" id="toggle-all-btn" type="button">全部展开</button>
+        </div>
+        <div id="refresh-status-line" class="refresh-status hidden" role="status"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="sidebar">
+      <div class="side-card">
+        <div class="side-label">看板导航</div>
+        <nav class="nav" aria-label="看板导航">
+          <div class="nav-inner">
+            <a href="#overview" class="active">首页总览</a>
+            <a href="#section-macro">宏观与利率</a>
+            <a href="#section-market">市场与筹码</a>
+            <a href="#section-industry">行业专题</a>
+            <a href="#section-cost">成本跟踪</a>
+            <a href="#settings-section">阈值设置</a>
+          </div>
+        </nav>
+      </div>
+      <div class="side-card legend-card">
+        <div class="legend-title">信号灯</div>
+        <div class="legend-row"><span class="legend-dot" style="background:var(--up)"></span>利好 · 越红越强</div>
+        <div class="legend-scale" aria-hidden="true"><i style="background:#d8aaa4"></i><i style="background:#b35c56"></i><i style="background:#96433e"></i></div>
+        <div class="legend-row"><span class="legend-dot" style="background:var(--neutral)"></span>中性 · 淡蓝</div>
+        <div class="legend-row"><span class="legend-dot" style="background:var(--down)"></span>利空 · 越绿越强</div>
+        <div class="legend-scale" aria-hidden="true"><i style="background:#b9d0c1"></i><i style="background:#729681"></i><i style="background:#537665"></i></div>
+        <div class="legend-row"><span class="legend-dot" style="background:#a9aaa4"></span>只展示 / 待更新</div>
+        <p class="side-note">每个数字均附来源与数据日期。颜色深浅对应信号方向与强度；信号仅按规则机械判断，不替代原始数据。</p>
+      </div>
+    </aside>
+
+    <main class="main-col">
+      <div id="cache-banner" class="banner hidden" role="status"></div>
+
+      <section class="panel overview-panel" id="overview" aria-labelledby="overview-title">
+        <div class="overview-hero">
+          <div>
+            <span class="kicker">今日脉搏</span>
+            <h2 class="panel-title" id="overview-title">消费与宏观 · 今日脉搏</h2>
+            <p class="panel-sub">先看全局信号分布，再看 8 个核心高频指标；下方按四大板块展开全部模块。每个模块挑选最关键的 1–2 个数字，点击可直达明细。</p>
+          </div>
+          <div class="signal-summary" id="signal-summary"><div class="pulse-head"><span>模块信号分布</span></div></div>
+        </div>
+        <div class="stat-row" id="overview-stats"></div>
+        <div class="overview-block">
+          <div class="block-head"><h3 class="overview-heading">核心观察</h3><span class="block-note">从高频数据感知消费 · 信号、来源与日期同时可见</span></div>
+          <div id="focus-grid" class="focus-grid"></div>
+        </div>
+        <div class="overview-block">
+          <div class="block-head"><h3 class="overview-heading">模块雷达</h3><span class="block-note" id="module-count-note">点击名称展开明细</span></div>
+          <div id="overview-content"><div class="empty-state">正在读取最新数据…</div></div>
+        </div>
+      </section>
+
+      <div id="sections-container"></div>
+
+      <section class="panel" id="settings-section" aria-labelledby="settings-title">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title" id="settings-title">阈值设置</h2>
+            <p class="panel-sub">这里只调整页面判断规则，不改动原始数据。股息利差阈值保存后将实时同步至本地服务端与浏览器，并立即重算全页信号。</p>
+          </div>
+        </div>
+        <div class="settings-form">
+          <div class="field">
+            <label for="dividend-threshold">股息利差利好阈值（百分点）</label>
+            <input id="dividend-threshold" type="number" step="0.05" min="0" max="10" inputmode="decimal" aria-describedby="dividend-hint">
+            <span class="hint" id="dividend-hint">红利低波100股息率减10年期国债收益率高于该值为利好，否则为中性。默认 3.0 个百分点，可随时调整。</span>
+          </div>
+        </div>
+        <div class="settings-actions">
+          <button class="btn btn-primary" id="save-settings-btn" type="button">保存设置</button>
+          <button class="btn btn-ghost" id="reset-settings-btn" type="button">恢复默认 (3.0)</button>
+          <span class="message" id="settings-message"></span>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-note">
+          颜色与口径：越红越利好、越绿越利空、淡蓝为中性、灰色为只展示或待更新；涨跌数字同时遵循“涨红跌绿”。“利好/中性/利空”是按各模块预设规则给出的机械判断，与原始数据分开显示，不构成投资建议。来源不可达或尚未披露时显示“未获取/待更新”，不使用估算值或旧期数据顶替最新期。
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top hidden" aria-label="回到顶部" title="回到顶部">↑ 顶部</button>
+
+  <script src="./echarts.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

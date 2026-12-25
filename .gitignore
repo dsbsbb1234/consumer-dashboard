@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.tmp
+~$*.xlsx
+preview_screenshots/
+data/settings.json
+.DS_Store
+Thumbs.db
