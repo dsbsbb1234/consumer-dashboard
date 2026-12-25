@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-12-25T11:58:42+08:00",
+  "generated_at": "2026-12-25T15:32:37+08:00",
   "latest_data_date": "2026-12-25",
   "ok_sources": 24,
   "total_sources": 24,
   "items": [
     {
-      "source": "exports",
+      "source": "chinabond",
       "status": "ok",
-      "detail": "获取成功（6条）"
-    },
-    {
-      "source": "cpi",
-      "status": "ok",
-      "detail": "获取成功（18条）"
+      "detail": "获取成功（40条）"
     },
     {
       "source": "fed_rate",
@@ -25,22 +20,22 @@
       "detail": "获取成功（18条）"
     },
     {
+      "source": "exports",
+      "status": "ok",
+      "detail": "获取成功（6条）"
+    },
+    {
+      "source": "cpi",
+      "status": "ok",
+      "detail": "获取成功（18条）"
+    },
+    {
+      "source": "retail",
+      "status": "ok",
+      "detail": "获取成功（6条）"
+    },
+    {
       "source": "fx_usdcny",
-      "status": "ok",
-      "detail": "获取成功（45条）"
-    },
-    {
-      "source": "gold_gc",
-      "status": "ok",
-      "detail": "获取成功（45条）"
-    },
-    {
-      "source": "chinabond",
-      "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "brent_oil",
       "status": "ok",
       "detail": "获取成功（45条）"
     },
@@ -50,37 +45,7 @@
       "detail": "获取成功（40条）"
     },
     {
-      "source": "fut_sc",
-      "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "fut_lh",
-      "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "retail",
-      "status": "ok",
-      "detail": "获取成功（6条）"
-    },
-    {
-      "source": "fut_b",
-      "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "cs_000932_perf",
-      "status": "ok",
-      "detail": "获取成功（15条）"
-    },
-    {
-      "source": "wti_cl",
-      "status": "ok",
-      "detail": "获取成功（45条）"
-    },
-    {
-      "source": "fut_cu",
+      "source": "fut_a",
       "status": "ok",
       "detail": "获取成功（40条）"
     },
@@ -90,17 +55,27 @@
       "detail": "获取成功（40条）"
     },
     {
-      "source": "sw1",
+      "source": "wti_cl",
       "status": "ok",
-      "detail": "获取成功（31条）"
+      "detail": "获取成功（45条）"
     },
     {
-      "source": "fut_al",
+      "source": "fut_sc",
       "status": "ok",
       "detail": "获取成功（40条）"
     },
     {
-      "source": "fut_a",
+      "source": "brent_oil",
+      "status": "ok",
+      "detail": "获取成功（45条）"
+    },
+    {
+      "source": "gold_gc",
+      "status": "ok",
+      "detail": "获取成功（45条）"
+    },
+    {
+      "source": "fut_b",
       "status": "ok",
       "detail": "获取成功（40条）"
     },
@@ -110,14 +85,39 @@
       "detail": "获取成功（20条）"
     },
     {
-      "source": "sse_etf",
-      "status": "ok",
-      "detail": "获取成功（2条）"
-    },
-    {
       "source": "cs_930955",
       "status": "ok",
       "detail": "获取成功（20条）"
+    },
+    {
+      "source": "fut_lh",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "sw1",
+      "status": "ok",
+      "detail": "获取成功（31条）"
+    },
+    {
+      "source": "cs_000932_perf",
+      "status": "ok",
+      "detail": "获取成功（15条）"
+    },
+    {
+      "source": "fut_al",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "fut_cu",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "sse_etf",
+      "status": "ok",
+      "detail": "获取成功（2条）"
     },
     {
       "source": "manual_data.xlsx",
