@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-12-25T15:32:37+08:00",
-  "latest_data_date": "2026-12-25",
+  "generated_at": "2026-12-26T15:04:16+08:00",
+  "latest_data_date": "2026-12-26",
   "ok_sources": 24,
   "total_sources": 24,
   "items": [
     {
-      "source": "chinabond",
+      "source": "retail",
       "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "fed_rate",
-      "status": "ok",
-      "detail": "获取成功（2条）"
+      "detail": "获取成功（6条）"
     },
     {
       "source": "ppi",
@@ -25,19 +20,34 @@
       "detail": "获取成功（6条）"
     },
     {
+      "source": "fed_rate",
+      "status": "ok",
+      "detail": "获取成功（2条）"
+    },
+    {
       "source": "cpi",
       "status": "ok",
       "detail": "获取成功（18条）"
     },
     {
-      "source": "retail",
+      "source": "chinabond",
       "status": "ok",
-      "detail": "获取成功（6条）"
+      "detail": "获取成功（40条）"
     },
     {
       "source": "fx_usdcny",
       "status": "ok",
       "detail": "获取成功（45条）"
+    },
+    {
+      "source": "fut_sr",
+      "status": "ok",
+      "detail": "获取成功（40条）"
+    },
+    {
+      "source": "fut_sc",
+      "status": "ok",
+      "detail": "获取成功（40条）"
     },
     {
       "source": "fut_pr",
@@ -50,17 +60,7 @@
       "detail": "获取成功（40条）"
     },
     {
-      "source": "fut_sr",
-      "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "wti_cl",
-      "status": "ok",
-      "detail": "获取成功（45条）"
-    },
-    {
-      "source": "fut_sc",
+      "source": "fut_b",
       "status": "ok",
       "detail": "获取成功（40条）"
     },
@@ -75,9 +75,14 @@
       "detail": "获取成功（45条）"
     },
     {
-      "source": "fut_b",
+      "source": "fut_lh",
       "status": "ok",
       "detail": "获取成功（40条）"
+    },
+    {
+      "source": "cs_000932_perf",
+      "status": "ok",
+      "detail": "获取成功（16条）"
     },
     {
       "source": "cs_000932_ind",
@@ -90,7 +95,7 @@
       "detail": "获取成功（20条）"
     },
     {
-      "source": "fut_lh",
+      "source": "fut_cu",
       "status": "ok",
       "detail": "获取成功（40条）"
     },
@@ -100,17 +105,12 @@
       "detail": "获取成功（31条）"
     },
     {
-      "source": "cs_000932_perf",
+      "source": "wti_cl",
       "status": "ok",
-      "detail": "获取成功（15条）"
+      "detail": "获取成功（45条）"
     },
     {
       "source": "fut_al",
-      "status": "ok",
-      "detail": "获取成功（40条）"
-    },
-    {
-      "source": "fut_cu",
       "status": "ok",
       "detail": "获取成功（40条）"
     },
